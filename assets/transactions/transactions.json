@@ -1,0 +1,29 @@
+[
+{
+"id": 1,
+"merchant": "Netflix",
+"image": "https://logo.clearbit.com/netflix.com",
+"amount": -17.99,
+"method": "Visa",
+"status": "Completed",
+"date": "2025-09-25T20:24:00"
+},
+{
+"id": 2,
+"merchant": "Spotify",
+"image": "https://logo.clearbit.com/spotify.com",
+"amount": -32.45,
+"method": "MasterCard",
+"status": "Completed",
+"date": "2025-09-24T10:54:00"
+},
+{
+"id": 3,
+"merchant": "Amazon",
+"image": "https://logo.clearbit.com/amazon.com",
+"amount": -23.56,
+"method": "Visa",
+"status": "Pending",
+"date": "2025-09-26T05:04:00"
+}
+]
